@@ -1,0 +1,1087 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Studio Kiss | Премиальная фотостудия в Санкт-Петербурге</title>
+    
+    <!-- SEO метатеги (аналог SEO плагина) -->
+    <meta name="description" content="Премиальная фотостудия Studio Kiss в Санкт-Петербурге. Профессиональная фотосъемка, аренда интерьерных студий, портретная и свадебная съемка. 8 лет опыта, 5 студий в центре города.">
+    <meta name="keywords" content="фотостудия, аренда студии, фотосессия, свадебная съемка, портретная съемка, Санкт-Петербург, интерьерная студия, профессиональная фотосъемка">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://studiokiss.ru">
+    <meta property="og:title" content="Studio Kiss — премиальная фотостудия в Санкт-Петербурге">
+    <meta property="og:description" content="Профессиональная фотостудия в сердце Петербурга. Аренда студий, фотосессии, мероприятия.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://studiokiss.ru">
+    <meta property="og:image" content="https://avatars.mds.yandex.net/i?id=f6ce7d097527e548e6de7f1c794d2e12_l-12737181-images-thumbs&n=13">
+    
+    <!-- Google Analytics 4 (аналог плагина) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-EPK7E07N70"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-EPK7E07N70');
+    </script>
+    
+    <!-- Schema.org разметка для LocalBusiness -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Studio Kiss",
+        "image": "https://avatars.mds.yandex.net/i?id=f6ce7d097527e548e6de7f1c794d2e12_l-12737181-images-thumbs&n=13",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Невский пр. 100",
+            "addressLocality": "Санкт-Петербург",
+            "addressCountry": "RU"
+        },
+        "telephone": "+7 (812) 777-88-99",
+        "email": "hello@studiokiss.ru",
+        "openingHours": "Mo-Fr 10:00-21:00, Sa-Su 11:00-19:00",
+        "priceRange": "₽₽",
+        "url": "https://studiokiss.ru"
+    }
+    </script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Lightbox CSS для галереи -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: #f9f7f4;
+            color: #2a241f;
+            line-height: 1.5;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" opacity="0.03"><path fill="none" stroke="%238b7355" stroke-width="0.5" d="M0 0 L200 200 M200 0 L0 200"/><circle cx="100" cy="100" r="40" stroke="%238b7355" stroke-width="0.3" fill="none"/></svg>');
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 32px;
+        }
+
+        header {
+            background: #ffffff;
+            border-bottom: 1px solid #e8e0d8;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.02);
+        }
+        .header-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            padding: 28px 0;
+            gap: 24px;
+        }
+        .logo {
+            cursor: pointer;
+        }
+        .logo h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2.4rem;
+            font-weight: 500;
+            letter-spacing: 1px;
+            color: #3a2c23;
+            border-bottom: 2px solid #d4b48c;
+            display: inline-block;
+            padding-bottom: 6px;
+        }
+        .logo p {
+            font-size: 0.7rem;
+            letter-spacing: 3px;
+            color: #9b8a7a;
+            margin-top: 8px;
+            text-transform: uppercase;
+        }
+        .contact-info {
+            display: flex;
+            gap: 28px;
+        }
+        .contact-info a {
+            text-decoration: none;
+            color: #5a4a3a;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.85rem;
+            transition: 0.2s;
+            font-weight: 400;
+        }
+        .contact-info a:hover { color: #b4946c; }
+        .social-icons a {
+            margin-left: 18px;
+            color: #9b8a7a;
+            font-size: 1.1rem;
+            transition: 0.2s;
+        }
+        .social-icons a:hover { color: #b4946c; transform: translateY(-2px); }
+
+        nav {
+            border-top: 1px solid #f0ebe6;
+            border-bottom: 1px solid #f0ebe6;
+            padding: 14px 0;
+        }
+        .nav-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 42px;
+            list-style: none;
+        }
+        .nav-links a {
+            text-decoration: none;
+            font-weight: 500;
+            color: #3a2c23;
+            font-size: 0.85rem;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            transition: 0.2s;
+            cursor: pointer;
+        }
+        .nav-links a:hover, .nav-links a.active { color: #b4946c; letter-spacing: 2px; }
+
+        section {
+            padding: 80px 0;
+            border-bottom: 1px solid #ede7e1;
+        }
+        h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2.8rem;
+            font-weight: 500;
+            margin-bottom: 48px;
+            text-align: center;
+            color: #3a2c23;
+            position: relative;
+            letter-spacing: -0.3px;
+        }
+        h2:after {
+            content: '✦';
+            display: block;
+            font-size: 1.4rem;
+            color: #d4b48c;
+            margin-top: 16px;
+            font-weight: 300;
+        }
+        .btn {
+            display: inline-block;
+            background: #ffffff;
+            border: 1.5px solid #d4b48c;
+            color: #5a4a3a;
+            padding: 12px 32px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s;
+            cursor: pointer;
+            font-size: 0.8rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            background: transparent;
+        }
+        .btn:hover {
+            background: #d4b48c;
+            color: #ffffff;
+            border-color: #d4b48c;
+        }
+        .btn-outline {
+            background: transparent;
+            border: 1px solid #d4b48c;
+            color: #5a4a3a;
+        }
+        .btn-outline:hover { background: #d4b48c; color: white; }
+
+        .form-card {
+            background: #ffffff;
+            padding: 48px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.03);
+            border: 1px solid #ede7e1;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .form-group {
+            margin-bottom: 24px;
+        }
+        input, select {
+            width: 100%;
+            padding: 14px 18px;
+            border: 1px solid #e2d8d0;
+            background: #fffdfb;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.9rem;
+            transition: 0.2s;
+        }
+        input:focus, select:focus { outline: none; border-color: #d4b48c; }
+
+        .hero-section {
+            position: relative;
+            background-image: url('https://avatars.mds.yandex.net/i?id=f6ce7d097527e548e6de7f1c794d2e12_l-12737181-images-thumbs&n=13');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            height: 85vh;
+            min-height: 550px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            border-bottom: none;
+            margin-bottom: 0;
+        }
+        .hero-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.45);
+            z-index: 1;
+        }
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 800px;
+            padding: 20px;
+        }
+        .hero-content h2 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            color: white;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.4);
+        }
+        .hero-content h2:after {
+            background: #d4b48c;
+            width: 60px;
+            height: 2px;
+            margin: 20px auto 0;
+        }
+        .hero-content p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            text-shadow: 1px 1px 4px rgba(0,0,0,0.3);
+        }
+        .hero-content .btn {
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(4px);
+            border-color: white;
+            color: white;
+        }
+        .hero-content .btn:hover {
+            background: #d4b48c;
+            border-color: #d4b48c;
+            color: #2a241f;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 48px;
+            margin-top: 20px;
+        }
+        .service-card {
+            background: #ffffff;
+            text-align: center;
+            padding-bottom: 24px;
+            border-bottom: 2px solid #ede7e1;
+            transition: 0.2s;
+        }
+        .service-card:hover { border-bottom-color: #d4b48c; transform: translateY(-5px); }
+        .service-card img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            margin-bottom: 20px;
+            filter: grayscale(10%);
+        }
+        .service-card h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.6rem;
+            font-weight: 500;
+            margin-bottom: 8px;
+        }
+        .price {
+            font-weight: 500;
+            color: #b4946c;
+            margin: 12px 0;
+            letter-spacing: 1px;
+        }
+
+        /* СТРАНИЦА О НАС */
+        .about-hero {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 50px;
+            align-items: center;
+            margin-bottom: 60px;
+        }
+        .about-hero-image {
+            flex: 1;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 20px 35px rgba(0,0,0,0.1);
+        }
+        .about-hero-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        .about-hero-text {
+            flex: 1;
+        }
+        .about-hero-text h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2.2rem;
+            font-weight: 500;
+            color: #3a2c23;
+            margin-bottom: 20px;
+        }
+        .about-hero-text p {
+            color: #6b5a4c;
+            margin-bottom: 20px;
+            line-height: 1.7;
+        }
+        .advantages-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 32px;
+            margin-top: 20px;
+        }
+        .advantage-card {
+            background: #ffffff;
+            padding: 32px 24px;
+            text-align: center;
+            border-radius: 16px;
+            transition: all 0.3s;
+            border: 1px solid #ede7e1;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.02);
+        }
+        .advantage-card:hover {
+            transform: translateY(-5px);
+            border-color: #d4b48c;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.05);
+        }
+        .advantage-icon {
+            width: 70px;
+            height: 70px;
+            background: #f5efe9;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 1.8rem;
+            color: #b4946c;
+            transition: 0.3s;
+        }
+        .advantage-card:hover .advantage-icon {
+            background: #d4b48c;
+            color: white;
+        }
+        .advantage-card h4 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin-bottom: 12px;
+            color: #3a2c23;
+        }
+        .advantage-card p {
+            color: #7a6a5c;
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+
+        /* ГАЛЕРЕЯ С LIGHTBOX */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+        .gallery-item {
+            overflow: hidden;
+            border-radius: 4px;
+            transition: 0.3s;
+            background: #fff;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+            cursor: pointer;
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 320px;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.4s ease;
+        }
+        .gallery-item:hover img {
+            transform: scale(1.02);
+        }
+
+        /* СТУДИИ */
+        .studios-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+            margin-top: 20px;
+        }
+        .studio-card {
+            background: #ffffff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+            border: 1px solid #f0ebe6;
+        }
+        .studio-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 25px 45px rgba(0,0,0,0.1);
+            border-color: #d4b48c;
+        }
+        .studio-card img {
+            width: 100%;
+            height: 320px;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+        .studio-card:hover img {
+            transform: scale(1.02);
+        }
+        .studio-info {
+            padding: 28px 24px 32px;
+            text-align: center;
+        }
+        .studio-info h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.8rem;
+            font-weight: 500;
+            color: #3a2c23;
+            margin-bottom: 12px;
+        }
+        .studio-info p {
+            color: #6b5a4c;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+        .studio-price {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: #b4946c;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+        }
+        .studio-btn {
+            background: transparent;
+            border: 1.5px solid #d4b48c;
+            color: #5a4a3a;
+            padding: 10px 28px;
+            cursor: pointer;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.75rem;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            transition: 0.3s;
+        }
+        .studio-btn:hover {
+            background: #d4b48c;
+            color: white;
+        }
+
+        /* КОНТАКТЫ С КАРТОЙ */
+        .contacts-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            background: #ffffff;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 25px 50px rgba(0,0,0,0.05);
+            border: 1px solid #ede7e1;
+        }
+        .contacts-info {
+            padding: 48px 40px;
+            background: linear-gradient(145deg, #fffdfb 0%, #fefaf7 100%);
+        }
+        .contacts-info h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.8rem;
+            font-weight: 500;
+            color: #3a2c23;
+            margin-bottom: 16px;
+        }
+        .contacts-info > p {
+            color: #7a6a5c;
+            margin-bottom: 40px;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+        .contact-details {
+            margin-bottom: 40px;
+        }
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            margin-bottom: 28px;
+            transition: 0.2s;
+        }
+        .contact-item:hover {
+            transform: translateX(5px);
+        }
+        .contact-icon {
+            width: 52px;
+            height: 52px;
+            background: #f5efe9;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #b4946c;
+            font-size: 1.3rem;
+            transition: 0.3s;
+        }
+        .contact-item:hover .contact-icon {
+            background: #d4b48c;
+            color: white;
+        }
+        .contact-text h4 {
+            font-weight: 600;
+            margin-bottom: 6px;
+            color: #3a2c23;
+            font-size: 1rem;
+        }
+        .contact-text p, .contact-text a {
+            color: #7a6a5c;
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: 0.2s;
+        }
+        .contact-text a:hover {
+            color: #b4946c;
+        }
+        .social-links-contacts {
+            display: flex;
+            gap: 16px;
+            margin-top: 30px;
+        }
+        .social-links-contacts a {
+            width: 44px;
+            height: 44px;
+            background: #f5efe9;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #b4946c;
+            font-size: 1.2rem;
+            transition: 0.3s;
+        }
+        .social-links-contacts a:hover {
+            background: #d4b48c;
+            color: white;
+            transform: translateY(-3px);
+        }
+        .map-container {
+            margin-top: 24px;
+            border-radius: 16px;
+            overflow: hidden;
+            height: 300px;
+            border: 1px solid #ede7e1;
+        }
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+        .work-hours {
+            margin-top: 24px;
+            padding-top: 24px;
+            border-top: 1px solid #ede7e1;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        footer {
+            background: #2a241f;
+            color: #ddd2c8;
+            padding: 60px 0 32px;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+            gap: 48px;
+        }
+        .footer-grid a {
+            color: #cbbaa8;
+            text-decoration: none;
+            display: block;
+            margin: 8px 0;
+            font-size: 0.85rem;
+            transition: 0.2s;
+            cursor: pointer;
+        }
+        .footer-grid a:hover { color: #ffffff; padding-left: 4px; }
+        .footer-grid p {
+            margin: 8px 0;
+            font-size: 0.85rem;
+            line-height: 1.5;
+        }
+        .footer-grid .requisites {
+            font-family: monospace;
+            font-size: 0.8rem;
+            background: rgba(255,255,255,0.05);
+            padding: 12px;
+            border-radius: 8px;
+            margin-top: 8px;
+        }
+
+        .filter-buttons {
+            display: flex;
+            gap: 12px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 48px;
+        }
+        .filter-btn {
+            background: none;
+            border: 1px solid #e2d8d0;
+            padding: 8px 26px;
+            cursor: pointer;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.75rem;
+            letter-spacing: 1px;
+            transition: 0.2s;
+        }
+        .filter-btn.active-filter {
+            background: #d4b48c;
+            color: white;
+            border-color: #d4b48c;
+        }
+        .services-catalog {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px,1fr));
+            gap: 40px;
+        }
+        .pagination {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 48px;
+        }
+        .page-btn {
+            background: none;
+            border: 1px solid #e2d8d0;
+            padding: 6px 16px;
+            cursor: pointer;
+            font-family: 'Montserrat';
+        }
+        .page-btn.active-page {
+            background: #d4b48c;
+            color: white;
+        }
+
+        @media (max-width: 768px) {
+            .container { padding: 0 20px; }
+            h2 { font-size: 2rem; }
+            .hero-section { height: 60vh; min-height: 400px; }
+            .hero-content h2 { font-size: 2rem; }
+            .gallery-grid { grid-template-columns: 1fr; }
+            .gallery-item img { height: 280px; }
+            .studios-grid { grid-template-columns: 1fr; }
+            .contacts-wrapper { grid-template-columns: 1fr; gap: 0; border-radius: 20px; }
+            .contacts-info, .contacts-form { padding: 32px 24px; }
+            .footer-grid { gap: 32px; }
+            .about-hero { flex-direction: column; }
+            .advantages-grid { grid-template-columns: 1fr; }
+            .map-container { height: 250px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <div class="header-top">
+            <div class="logo" onclick="showPage('home')">
+                <h1>Studio Kiss</h1>
+                <p>— премиальная фотостудия в Санкт-Петербурге</p>
+            </div>
+            <div class="contact-info">
+                <a href="tel:+78127778899"><i class="fas fa-phone-alt"></i> +7 (812) 777-88-99</a>
+                <a href="mailto:hello@studiokiss.ru"><i class="fas fa-envelope"></i> hello@studiokiss.ru</a>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-vk"></i></a>
+                </div>
+            </div>
+        </div>
+        <nav>
+            <ul class="nav-links" id="mainNav">
+                <li><a onclick="showPage('home')" class="active">Главная</a></li>
+                <li><a onclick="showPage('about')">О нас</a></li>
+                <li><a onclick="showPage('gallery')">Галерея</a></li>
+                <li><a onclick="showPage('booking')">Заказать мероприятие</a></li>
+                <li><a onclick="showPage('services-page')">Наши услуги</a></li>
+                <li><a onclick="showPage('interior')">Интерьерные студии</a></li>
+                <li><a onclick="showPage('contacts')">Контакты</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main id="app-root">
+    <!-- ГЛАВНАЯ -->
+    <div id="home-page">
+        <div class="hero-section">
+            <div class="hero-content">
+                <h2>Мы создаем воспоминания</h2>
+                <p>Профессиональная фотостудия в сердце Санкт-Петербурга</p>
+                <a onclick="showPage('booking')" class="btn">Заказать мероприятие</a>
+            </div>
+        </div>
+
+        <section>
+            <div class="container">
+                <h2>Наши услуги</h2>
+                <div class="services-grid" id="homeServices"></div>
+            </div>
+        </section>
+
+        <section style="background: #fefcf9;">
+            <div class="container">
+                <h2>Интерьерные студии</h2>
+                <div class="studios-grid" id="homeStudiosGrid"></div>
+            </div>
+        </section>
+    </div>
+
+    <!-- О НАС -->
+    <div id="about-page" style="display:none;">
+        <div class="container" style="padding: 80px 0;">
+            <h2>О фотостудии Studio Kiss</h2>
+            <div class="about-hero">
+                <div class="about-hero-image">
+                    <img src="https://i.pinimg.com/736x/fa/0b/ae/fa0baeac6670997fd3430f8ff7673d94.jpg" alt="Studio Kiss интерьер">
+                </div>
+                <div class="about-hero-text">
+                    <h3>Пространство для творчества и вдохновения</h3>
+                    <p>Studio Kiss — это не просто фотостудия. Мы создали место, где рождаются уникальные кадры, наполненные эмоциями и светом. Наша команда — профессионалы с 8-летним опытом, которые помогут воплотить любые идеи: от лаконичного портрета до масштабной свадебной съемки.</p>
+                    <p>Студия оснащена современным световым оборудованием, разнообразными фонами и реквизитом. У нас есть все необходимое для реализации самых смелых творческих замыслов.</p>
+                </div>
+            </div>
+
+            <h3 style="font-family: 'Cormorant Garamond', serif; font-size: 2rem; text-align: center; margin: 50px 0 30px; color: #3a2c23;">Почему выбирают нас</h3>
+            <div class="advantages-grid">
+                <div class="advantage-card">
+                    <div class="advantage-icon"><i class="fas fa-camera"></i></div>
+                    <h4>Профессиональное оборудование</h4>
+                    <p>Студийный свет Broncolor, профессиональные объективы Canon и Sony, разнообразные фоны и реквизит</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon"><i class="fas fa-expand-arrows-alt"></i></div>
+                    <h4>Просторные залы</h4>
+                    <p>Более 150 м² пространства, 3 тематические зоны, высота потолков до 4 метров</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon"><i class="fas fa-clock"></i></div>
+                    <h4>Удобный график</h4>
+                    <p>Работаем ежедневно с 10:00 до 21:00, возможна аренда ночью для творческих проектов</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <h4>Центр города</h4>
+                    <p>Удобное расположение в самом сердце Петербурга, рядом метро Невский проспект</p>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 50px;">
+                <a onclick="showPage('booking')" class="btn">Забронировать студию</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ГАЛЕРЕЯ С LIGHTBOX -->
+    <div id="gallery-page" style="display:none;">
+        <div class="container" style="padding:80px 0;">
+            <h2>Галерея Работ</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item"><a href="https://i.pinimg.com/736x/9c/0f/3b/9c0f3bee94f28f4feb188f3d5a3c431e.jpg" data-lightbox="gallery" data-title="Фотосессия 1"><img src="https://i.pinimg.com/736x/9c/0f/3b/9c0f3bee94f28f4feb188f3d5a3c431e.jpg" alt="Фотосессия 1"></a></div>
+                <div class="gallery-item"><a href="https://i.pinimg.com/originals/a8/24/5e/a8245ef64b4982992d6ac1e7a7433feb.jpg" data-lightbox="gallery" data-title="Фотосессия 2"><img src="https://i.pinimg.com/originals/a8/24/5e/a8245ef64b4982992d6ac1e7a7433feb.jpg" alt="Фотосессия 2"></a></div>
+                <div class="gallery-item"><a href="https://i.pinimg.com/736x/8a/65/3c/8a653cdd0575153a89555fbdd563c8cb.jpg" data-lightbox="gallery" data-title="Фотосессия 3"><img src="https://i.pinimg.com/736x/8a/65/3c/8a653cdd0575153a89555fbdd563c8cb.jpg" alt="Фотосессия 3"></a></div>
+                <div class="gallery-item"><a href="https://i.pinimg.com/originals/aa/27/b0/aa27b013f092228a9f36528bb251667e.jpg" data-lightbox="gallery" data-title="Студийная съемка"><img src="https://i.pinimg.com/originals/aa/27/b0/aa27b013f092228a9f36528bb251667e.jpg" alt="Студийная съемка"></a></div>
+                <div class="gallery-item"><a href="https://i.pinimg.com/originals/2a/43/96/2a4396c9851bd7f27b9f6125b7730f84.jpg?nii=t" data-lightbox="gallery" data-title="Портретная съемка"><img src="https://i.pinimg.com/originals/2a/43/96/2a4396c9851bd7f27b9f6125b7730f84.jpg?nii=t" alt="Портретная съемка"></a></div>
+                <div class="gallery-item"><a href="https://i.pinimg.com/736x/21/ed/01/21ed018ffd28003c477d0761c97c7441.jpg" data-lightbox="gallery" data-title="Творческая съемка"><img src="https://i.pinimg.com/736x/21/ed/01/21ed018ffd28003c477d0761c97c7441.jpg" alt="Творческая съемка"></a></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ЗАКАЗАТЬ МЕРОПРИЯТИЕ С ПРОВЕРКОЙ ДАТЫ -->
+    <div id="booking-page" style="display:none;">
+        <div class="container" style="padding:80px 0;">
+            <h2>Заказать мероприятие</h2>
+            <div class="form-card">
+                <form id="bookingForm">
+                    <div class="form-group">
+                        <select id="studioSelect" required>
+                            <option value="">Выберите студию</option>
+                            <option value="loft">Loft Minimal — 2 500 ₽/час</option>
+                            <option value="white">White Premium — 4 500 ₽/час</option>
+                            <option value="garden">Garden Terrace — 3 200 ₽/час</option>
+                        </select>
+                    </div>
+                    <div class="form-group"><input type="text" id="bookingName" placeholder="Ваше ФИО" required></div>
+                    <div class="form-group"><input type="tel" id="bookingPhone" placeholder="Телефон" required></div>
+                    <div class="form-group"><input type="email" id="bookingEmail" placeholder="Email" required></div>
+                    <div class="form-group"><input type="datetime-local" id="bookingDatetime" required></div>
+                    <button type="submit" class="btn">Отправить заявку</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- УСЛУГИ КАТАЛОГ -->
+    <div id="services-catalog-page" style="display:none;">
+        <div class="container" style="padding:80px 0;">
+            <h2>Наши услуги</h2>
+            <div class="services-grid" id="fullServicesGrid"></div>
+        </div>
+    </div>
+
+    <!-- СТУДИИ -->
+    <div id="interior-page" style="display:none;">
+        <div class="container" style="padding:80px 0;">
+            <h2>Интерьерные студии</h2>
+            <div class="studios-grid" id="fullStudiosGrid"></div>
+        </div>
+    </div>
+
+    <!-- КОНТАКТЫ С КАРТОЙ -->
+    <div id="contacts-page" style="display:none;">
+        <div class="container" style="padding:80px 0;">
+            <h2>Контакты</h2>
+            <div class="contacts-wrapper">
+                <div class="contacts-info">
+                    <h3>Studio Kiss</h3>
+                    <p>Мы всегда рады новым проектам и творческим идеям. Оставьте заявку или свяжитесь удобным для вас способом.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div class="contact-text"><h4>Наш адрес</h4><p>г. Санкт-Петербург, Хасанская 15к1</p></div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                            <div class="contact-text"><h4>Телефон</h4><a href="tel:+78127778899">+7 (812) 777-88-99</a></div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                            <div class="contact-text"><h4>Email</h4><a href="mailto:hello@studiokiss.ru">hello@studiokiss.ru</a></div>
+                        </div>
+                    </div>
+                    <div class="social-links-contacts">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-vk"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                    <div class="work-hours">
+                        <div><strong>Пн-Пт:</strong> 10:00 – 21:00</div>
+                        <div><strong>Сб-Вс:</strong> 11:00 – 19:00</div>
+                        <div><strong>Без выходных</strong></div>
+                    </div>
+                </div>
+                <div class="contacts-form">
+                    <h3>Мы на карте</h3>
+                    <div class="map-container">
+                        <iframe src="https://yandex.ru/map-widget/v1/?um=constructor:1b2c3d4e5f6g7h8i9j0k&mode=search&text=Санкт-Петербург,%20Хасанская%2017%15&z=17" allowfullscreen></iframe>
+                    </div>
+                    <div style="margin-top: 20px; text-align: center;">
+                        <a href="https://yandex.ru/maps/2/saint-petersburg/house/khasanskaya_ulitsa_15/Z0kYcg5gTUYPQFtjfXVydHxmYg==/?indoorLevel=1&ll=30.492508%2C59.935238&z=16.92" target="_blank" class="btn" style="font-size:0.7rem;">Открыть в Яндекс.Картах →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <h4 style="margin-bottom:16px;">Studio Kiss</h4>
+                <p>Премиальная фотостудия в сердце Петербурга</p>
+                <p style="margin-top:12px;"><i class="fas fa-map-marker-alt"></i>г. Санкт-Петербург, Хасанская 15к1</p>
+            </div>
+            <div>
+                <h4 style="margin-bottom:16px;">Меню</h4>
+                <a onclick="showPage('home')">Главная</a>
+                <a onclick="showPage('about')">О нас</a>
+                <a onclick="showPage('services-page')">Услуги</a>
+                <a onclick="showPage('contacts')">Контакты</a>
+            </div>
+            <div>
+                <h4 style="margin-bottom:16px;">Контакты</h4>
+                <p><i class="fas fa-phone-alt"></i> +7 (812) 777-88-99</p>
+                <p><i class="fas fa-envelope"></i> hello@studiokiss.ru</p>
+            </div>
+            <div>
+                <h4 style="margin-bottom:16px;">Реквизиты</h4>
+                <div class="requisites">
+                    <p><strong>ИП Карась </strong></p>
+                    <p>ИНН 3485793854798</p>
+                    <p>ОГРНИП 4385856004304252</p>
+                    <p style="margin-top:8px;"><i class="fas fa-map-pin"></i> Санкт-Петербург,<br>Хасанская 15к1</p>
+                </div>
+            </div>
+        </div>
+        <div style="text-align:center; margin-top: 48px; font-size:0.75rem; color:#b0a090;">© 2026 Studio Kiss — создаем воспоминания</div>
+    </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox-plus-jquery.min.js"></script>
+<script>
+    // Данные
+    const allServices = [
+        { name: "Персональная фотосессия", desc: "Индивидуальная фотосессия в студии, помощь с образами, профессиональная ретушь 10 фото", price: "5 000 ₽", img: "https://avatars.mds.yandex.net/i?id=4085ba939f95c7ab218fa130a06882e84f05ebcc-12630942-images-thumbs&n=13" },
+        { name: "Свадебная съемка", desc: "Love story, репортаж, постановочные кадры, 4 часа работы фотографа", price: "25 000 ₽", img: "https://avatars.mds.yandex.net/i?id=a3ab901d1aedb54d8c466f457cd40a9f86af221c-12471273-images-thumbs&n=13" },
+        { name: "Fashion-съемка", desc: "Профессиональная съемка для портфолио, lookbook, каталогов", price: "15 000 ₽", img: "https://avatars.mds.yandex.net/get-entity_search/11019286/1189980555/SUx182_2x" }
+    ];
+
+    const studiosData = [
+        { name: "Minimal White", description: "Полностью белый зал с циклорамой 5 метров, профессиональным световым оборудованием и отдельной гримерной комнатой.", price: "4 500", img: "https://studiokisskiss5.wordpress.com/wp-content/uploads/2023/10/photo_2023-10-18_14-08-00.jpg" },
+        { name: "Classic Loft", description: "Просторная студия с кирпичной кладкой, высокими потолками, естественным освещением и зоной отдыха.", price: "3 200", img: "https://studiokisskiss5.wordpress.com/wp-content/uploads/2023/10/photo_2023-10-18_14-07-12.jpg?w=576" },
+        { name: "Black Room", description: "Уникальная студия с черными стенами и полом, идеально для модных и драматичных съемок.", price: "3 800", img: "https://studiokisskiss5.wordpress.com/wp-content/uploads/2023/10/photo_1_2023-10-18_14-06-49.jpg?w=768" }
+    ];
+
+    function renderHomeServices() {
+        const container = document.getElementById("homeServices");
+        if (container) {
+            container.innerHTML = allServices.map(s => `
+                <div class="service-card">
+                    <img src="${s.img}" alt="${s.name}">
+                    <div class="service-info"><h3>${s.name}</h3><p>${s.desc}</p><div class="price">${s.price}</div></div>
+                </div>
+            `).join('');
+        }
+    }
+
+    function renderFullServices() {
+        const container = document.getElementById("fullServicesGrid");
+        if (container) {
+            container.innerHTML = allServices.map(s => `
+                <div class="service-card">
+                    <img src="${s.img}" alt="${s.name}">
+                    <div class="service-info"><h3>${s.name}</h3><p>${s.desc}</p><div class="price">${s.price}</div><button class="btn" onclick="showPage('booking')">Записаться</button></div>
+                </div>
+            `).join('');
+        }
+    }
+
+    function renderHomeStudios() {
+        const container = document.getElementById("homeStudiosGrid");
+        if (container) {
+            container.innerHTML = studiosData.slice(0,2).map(studio => `
+                <div class="studio-card">
+                    <img src="${studio.img}" alt="${studio.name}">
+                    <div class="studio-info">
+                        <h3>${studio.name}</h3>
+                        <p>${studio.description}</p>
+                        <div class="studio-price">${studio.price} ₽ <span>/ час</span></div>
+                        <button class="studio-btn" onclick="showPage('booking')">Забронировать</button>
+                    </div>
+                </div>
+            `).join('');
+        }
+    }
+
+    function renderFullStudios() {
+        const container = document.getElementById("fullStudiosGrid");
+        if (container) {
+            container.innerHTML = studiosData.map(studio => `
+                <div class="studio-card">
+                    <img src="${studio.img}" alt="${studio.name}">
+                    <div class="studio-info">
+                        <h3>${studio.name}</h3>
+                        <p>${studio.description}</p>
+                        <div class="studio-price">${studio.price} ₽ <span>/ час</span></div>
+                        <button class="studio-btn" onclick="showPage('booking')">Забронировать</button>
+                    </div>
+                </div>
+            `).join('');
+        }
+    }
+
+    const pages = {
+        home: document.getElementById("home-page"),
+        about: document.getElementById("about-page"),
+        gallery: document.getElementById("gallery-page"),
+        booking: document.getElementById("booking-page"),
+        "services-page": document.getElementById("services-catalog-page"),
+        interior: document.getElementById("interior-page"),
+        contacts: document.getElementById("contacts-page")
+    };
+
+    function showPage(pageId) {
+        Object.values(pages).forEach(p => { if(p) p.style.display = "none"; });
+        if(pages[pageId]) pages[pageId].style.display = "block";
+        
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            const linkPage = link.innerText.toLowerCase().replace(/ /g, '').replace('заказатьмероприятие', 'booking');
+            if ((pageId === 'booking' && link.innerText.includes('Заказать')) ||
+                (pageId === linkPage)) {
+                link.classList.add('active');
+            } else {
+                link.classList.remove('active');
+            }
+        });
+        
+        if (pageId === "home") { renderHomeServices(); renderHomeStudios(); }
+        if (pageId === "services-page") renderFullServices();
+        if (pageId === "interior") renderFullStudios();
+        
+        window.scrollTo(0,0);
+    }
+
+    // Форма бронирования с проверкой даты
+    document.getElementById("bookingForm")?.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const datetime = document.getElementById("bookingDatetime").value;
+        if (!datetime) {
+            alert("❌ Сначала выберите дату и время в расписании");
+            return;
+        }
+        alert("✅ Заявка отправлена! Менеджер свяжется с вами для подтверждения.");
+        e.target.reset();
+    });
+
+    renderHomeServices();
+    renderHomeStudios();
+    showPage('home');
+</script>
+</body>
+</html>
